@@ -310,10 +310,6 @@ Para executar os testes:
 11. Controller → HTTP Response
 ```
 
-## 🤝 Contribuindo
-
-Contribuições são bem-vindas! Sinta-se à vontade para abrir issues e pull requests.
-
 ## 📄 Licença
 
 Este projeto é open source e está disponível sob a licença MIT.
