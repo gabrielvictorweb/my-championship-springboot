@@ -1,0 +1,17 @@
+version: "3.8"
+services:
+    postgres:
+        image: postgres
+        environment:
+            POSTGRES_PASSWORD: 123456
+            POSTGRES_DB: "postgres"
+            WDS_SOCKET_HOST: "127.0.0.1"
+            CHOKIDAR_USEPOLLING: true
+            WATCHPACK_POLLING: true
+        ports:
+            - "5432:5432"
+        networks:
+            - my-championship-springboot
+networks:
+    my-championship-springboot:
+        name: my-championship-springboot
